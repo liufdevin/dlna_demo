@@ -1,7 +1,7 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
-import 'package:dlna_dart/dlna.dart';
-import 'package:dlna_dart/xmlParser.dart';
+import 'dlna/dlna.dart';
+import 'dlna/xmlParser.dart';
 import 'package:flutter/services.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/foundation.dart';

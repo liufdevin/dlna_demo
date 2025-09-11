@@ -1,16 +1,18 @@
 # flutter_dlna_demo
+功能实现demo
+1. 获取局域网内所有dlna渲染器，控制媒体播放，以及设置本地媒体
+2. 获取局域网内所有dlna媒体服务器
 
-A new Flutter project.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+参考插件dlna_dart 0.1.0 ，新增发现媒体服务器
+源码地址 https://github.com/suconghou/dlna-dart
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+运行flutter_dlna_demo
+![img.png](img.png)
+
+![img_1.png](img_1.png)
+
+![img_2.png](img_2.png)

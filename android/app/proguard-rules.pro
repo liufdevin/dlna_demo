@@ -2,3 +2,11 @@
 -keep class com.mr.flutter.plugin.filepicker.** { *; }
 -keep class com.nononsenseapps.filepicker.** { *; }
 -keep class androidx.documentfile.provider.** { *; }
+-keep class androidx.core.content.** { *; }
+-keep class androidx.core.app.** { *; }
+-keep class androidx.core.provider.** { *; }
+-keep class androidx.core.database.** { *; }
+-keep class android.provider.** { *; }
+-keep class android.support.v4.** { *; }
+-keep class android.database.** { *; }
+-keep class android.content.** { *; }
